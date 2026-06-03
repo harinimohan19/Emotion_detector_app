@@ -1,4 +1,5 @@
-# Emotion Detector using Watson NLP and Flask
+# Final Project
+## Emotion Detector using Watson NLP and Flask
 
 This project was developed as the Final Project for the IBM Skills Network course "Developing AI Applications with Python and Flask."
 
